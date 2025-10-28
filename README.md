@@ -1,6 +1,6 @@
 # 🚀 DIO - Laboratório de AWS Step Functions
 
-Repositório criado para o desafio de projeto "Consolidando Workflows Automatizados com AWS Step Functions" da plataforma DIO.me.
+Repositório criado para o desafio de projeto "Explorando Workflows Automatizados com AWS Step Functions" da plataforma DIO.me.
 
 ## 🎯 Objetivo do Projeto
 
